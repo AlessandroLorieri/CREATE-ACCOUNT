@@ -1,0 +1,8 @@
+.signupCard {
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+}
+
+.signupCard h2 {
+    font-weight: 600;
+}
